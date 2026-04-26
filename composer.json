@@ -1,0 +1,14 @@
+{
+    "name": "erik/eshop",
+    "description": "PHP E-shop with Groq API integration",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "neuron-core/neuron-ai": "^3.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
